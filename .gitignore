@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Data (Github-a data atilmir)
+data/raw/
+data/processed/
+*.xlsx
+*.csv
+*.joblib
+
+# Docker & IDE
+.idea/
+.vscode/
+.pytest_cache/
+postgres_data/

@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+.ipynb_checkpoints/
+data/raw/  # Orijinal böyük datanı Docker-ə salmağa ehtiyac yoxdur (model artıq öyrənib)
+notebooks/ # Notebooklar production-a lazım deyil
